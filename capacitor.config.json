@@ -1,0 +1,3 @@
+{"appId":"it.mycloud.app","appName":"MyCloud","webDir":"www",
+"server":{"cleartext":false,"allowNavigation":["archivio-nimbo.duckdns.org","mycloud-foto.duckdns.org"]},
+"android":{"allowMixedContent":false}}
